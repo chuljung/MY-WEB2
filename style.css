@@ -74,17 +74,27 @@ ul {
   color: #3b82f6;
 }
 
+.lang-switch-group {
+  display: flex;
+  gap: 6px;
+}
+
 .lang-switch {
   padding: 4px 10px;
   border: 1px solid #3b82f6;
   border-radius: 4px;
-  font-size: 0.85rem;
+  font-size: 0.8rem;
   font-weight: 600;
   color: #3b82f6;
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 .lang-switch:hover {
+  background-color: #3b82f6;
+  color: #fff;
+}
+
+.lang-switch.active {
   background-color: #3b82f6;
   color: #fff;
 }
